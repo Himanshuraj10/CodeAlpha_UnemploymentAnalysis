@@ -61,9 +61,10 @@ CodeAlpha_UnemploymentAnalysis/
 
 ## Installation (Windows PowerShell)
 
-Navigate into the `CodeAlpha_UnemploymentAnalysis` folder, create a virtual environment, activate it, and install dependencies:
+Clone the repository, navigate into the `CodeAlpha_UnemploymentAnalysis` folder, create a virtual environment, activate it, and install dependencies:
 
 ```powershell
+git clone https://github.com/Himanshuraj10/CodeAlpha_UnemploymentAnalysis.git
 cd CodeAlpha_UnemploymentAnalysis
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
