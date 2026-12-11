@@ -34,7 +34,7 @@ The project uses the original `Unemployment in India.csv` file from the Kaggle *
 ## Project Structure
 
 ```text
-Unemployment_Analysis/
+CodeAlpha_UnemploymentAnalysis/
 ├── data/
 │   └── Unemployment in India.csv
 ├── notebooks/
@@ -61,10 +61,10 @@ Unemployment_Analysis/
 
 ## Installation (Windows PowerShell)
 
-Navigate into the `Unemployment_Analysis` folder, create a virtual environment, activate it, and install dependencies:
+Navigate into the `CodeAlpha_UnemploymentAnalysis` folder, create a virtual environment, activate it, and install dependencies:
 
 ```powershell
-cd Unemployment_Analysis
+cd CodeAlpha_UnemploymentAnalysis
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
